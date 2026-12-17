@@ -16,7 +16,7 @@ Watch the complete setup process in action (click to play):
 
 [![Agentic Efficiency Improver Setup Demo](demo-thumbnail.png)](https://github.com/v-thlewis/agentic-efficiency-improver-fieldguide/raw/main/agentic-efficiency-improver-setup-demo.mp4)
 
-This video walks you through the entire setup process from start to finish. It was recorded during the public preview, so some wizard prompts and engine options may look slightly different in the GA release — follow the written steps below where they differ.
+This video walks through the setup and shows an example workflow run. The original footage was recorded during public preview; on-screen notes highlight current options, including when you can use Copilot without a personal access token. Follow the written steps below if the wizard prompts look different.
 
 ---
 
